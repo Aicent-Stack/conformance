@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the six Aicent vector families end to end and record the whole run.
+"""Run the seven Aicent vector families end to end and record the whole run.
 
 For each family this runner loads that family's own checker (check.py) and
 mutation battery (mutate.py), scores every case, records the derived verdict
@@ -28,6 +28,7 @@ FAMILIES = [
     "aicent-pulse-header",
     "aicent-uri-grammar",
     "aicent-route-shard",
+    "aicent-scoped-seal-key",
 ]
 
 SPEC = {
@@ -37,6 +38,7 @@ SPEC = {
     "aicent-pulse-header": "draft-li-rttp-iqa-addressing-02 sec. 7.1, 7.1.1, 7.1.2, 4.1, 4.3",
     "aicent-uri-grammar": "draft-li-rttp-iqa-addressing-02 sec. 4.1-4.2",
     "aicent-route-shard": "draft-li-rttp-iqa-addressing-02 sec. 4.4, 4.2, 9.1",
+    "aicent-scoped-seal-key": "draft-li-rttp-iqa-addressing-04 sec. 5.1, 6.5, 8.1, 8.2.1, 8.2.2",
 }
 
 
@@ -79,7 +81,13 @@ def run_cases(check, fam):
         got = norm(check.evaluate(c))
         expect = c.get("expect", True)
         exp = norm(expect)
-        if fam in ("aicent-grant-ref", "aicent-lease-boundary"):
+        if fam == "aicent-scoped-seal-key":
+            want = (c["expect"]["decision"], c["expect"]["reason"])
+            ok = (check.evaluate(c) == want)
+            rec = {"id": c["id"], "rule": c["rule"],
+                   "expect": ":".join(want), "got": ":".join(check.evaluate(c)),
+                   "agree": ok}
+        elif fam in ("aicent-grant-ref", "aicent-lease-boundary"):
             gp = check.parts(c)
             ok = (got == exp and gp == c.get("expect_parts"))
             rec = {"id": c["id"], "rule": c["rule"], "expect": exp, "got": got, "agree": ok}
@@ -175,6 +183,11 @@ def run_mutants(check, mutate, fam):
             rules[rule] = fn
             hits = [c["id"] for c in cases
                     if c["rule"] == rule and check.evaluate(c, rules) != c["expect"]]
+            record(name, hits)
+    elif fam == "aicent-scoped-seal-key":
+        for name, fn in mutate.M.items():
+            hits = [c["id"] for c in cases
+                    if fn(c) != (c["expect"]["decision"], c["expect"]["reason"])]
             record(name, hits)
     else:  # aicent-uri-grammar
         normative = [c for c in cases if c.get("status") != check.TIGHTENING_STATUS]

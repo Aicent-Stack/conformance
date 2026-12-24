@@ -1944,14 +1944,292 @@
       ],
       "mutants_killed": 9,
       "spec": "draft-li-rttp-iqa-addressing-02 sec. 4.4, 4.2, 9.1"
+    },
+    {
+      "agree_count": 24,
+      "case_count": 24,
+      "cases": [
+        {
+          "agree": true,
+          "expect": "conformant:frame_accepted",
+          "got": "conformant:frame_accepted",
+          "id": "SS-P01",
+          "rule": "R-CRED-ROOT-SIG"
+        },
+        {
+          "agree": true,
+          "expect": "conformant:frame_accepted",
+          "got": "conformant:frame_accepted",
+          "id": "SS-P02",
+          "rule": "R-CRED-ROOT-SIG"
+        },
+        {
+          "agree": true,
+          "expect": "conformant:frame_accepted",
+          "got": "conformant:frame_accepted",
+          "id": "SS-P03",
+          "rule": "R-CRED-ROOT-SIG"
+        },
+        {
+          "agree": true,
+          "expect": "conformant:frame_accepted",
+          "got": "conformant:frame_accepted",
+          "id": "SS-P04",
+          "rule": "R-CRED-ROOT-SIG"
+        },
+        {
+          "agree": true,
+          "expect": "conformant:frame_accepted",
+          "got": "conformant:frame_accepted",
+          "id": "SS-P05",
+          "rule": "R-CRED-ROOT-SIG"
+        },
+        {
+          "agree": true,
+          "expect": "conformant:frame_accepted",
+          "got": "conformant:frame_accepted",
+          "id": "SS-P06",
+          "rule": "R-SEALED-RECORD"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:credential_root_sig_bad",
+          "got": "nonconformant:credential_root_sig_bad",
+          "id": "SS-N01",
+          "rule": "R-CRED-ROOT-SIG"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:credential_missing_field",
+          "got": "nonconformant:credential_missing_field",
+          "id": "SS-N02",
+          "rule": "R-CRED-ROOT-SIG"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:credential_root_sig_bad",
+          "got": "nonconformant:credential_root_sig_bad",
+          "id": "SS-N03",
+          "rule": "R-CRED-ROOT-SIG"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:credential_root_sig_bad",
+          "got": "nonconformant:credential_root_sig_bad",
+          "id": "SS-N04",
+          "rule": "R-CRED-ROOT-SIG"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:credential_bad_length",
+          "got": "nonconformant:credential_bad_length",
+          "id": "SS-N05",
+          "rule": "R-CRED-ROOT-SIG"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:credential_root_sig_bad",
+          "got": "nonconformant:credential_root_sig_bad",
+          "id": "SS-N18",
+          "rule": "R-CRED-ROOT-SIG"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:scope_validity_window_exceeded",
+          "got": "nonconformant:scope_validity_window_exceeded",
+          "id": "SS-N06",
+          "rule": "R-SCOPE-BIND"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:credential_root_sig_bad",
+          "got": "nonconformant:credential_root_sig_bad",
+          "id": "SS-N07",
+          "rule": "R-SCOPE-BIND"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:subject_out_of_scope",
+          "got": "nonconformant:subject_out_of_scope",
+          "id": "SS-N08",
+          "rule": "R-SCOPE-COVERS"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:intent_template_bad",
+          "got": "nonconformant:intent_template_bad",
+          "id": "SS-N09",
+          "rule": "R-SCOPE-COVERS"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:seq_out_of_alloc",
+          "got": "nonconformant:seq_out_of_alloc",
+          "id": "SS-N10",
+          "rule": "R-SCOPE-COVERS"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:authority_revoked",
+          "got": "nonconformant:authority_revoked",
+          "id": "SS-N11",
+          "rule": "R-OFFLINE-REVOCATION"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:signing_epoch_public_material_unavailable",
+          "got": "nonconformant:signing_epoch_public_material_unavailable",
+          "id": "SS-N12",
+          "rule": "R-OFFLINE-REVOCATION"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:role_transfer_claimed",
+          "got": "nonconformant:role_transfer_claimed",
+          "id": "SS-N13",
+          "rule": "R-SIGNING-CAPABILITY-ONLY"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:root_authority_delegated",
+          "got": "nonconformant:root_authority_delegated",
+          "id": "SS-N14",
+          "rule": "R-ROOT-RETAIN"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:lease_expired",
+          "got": "nonconformant:lease_expired",
+          "id": "SS-N15",
+          "rule": "R-SEALED-RECORD"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:canonical_digest_bad",
+          "got": "nonconformant:canonical_digest_bad",
+          "id": "SS-N16",
+          "rule": "R-SEALED-RECORD"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:record_sig_bad",
+          "got": "nonconformant:record_sig_bad",
+          "id": "SS-N17",
+          "rule": "R-SEALED-RECORD"
+        }
+      ],
+      "family": "aicent-scoped-seal-key",
+      "mutant_count": 13,
+      "mutants": [
+        {
+          "killed": true,
+          "killed_by": [
+            "SS-N01",
+            "SS-N03",
+            "SS-N04",
+            "SS-N18",
+            "SS-N07"
+          ],
+          "name": "R-CRED-ROOT-SIG: accept any root signature"
+        },
+        {
+          "killed": true,
+          "killed_by": [
+            "SS-N02"
+          ],
+          "name": "R-CRED-ROOT-SIG: assume missing sig"
+        },
+        {
+          "killed": true,
+          "killed_by": [
+            "SS-N05"
+          ],
+          "name": "R-CRED-ROOT-SIG: accept bad length or encoding"
+        },
+        {
+          "killed": true,
+          "killed_by": [
+            "SS-N14"
+          ],
+          "name": "R-ROOT-RETAIN: allow root authority delegation"
+        },
+        {
+          "killed": true,
+          "killed_by": [
+            "SS-N06"
+          ],
+          "name": "R-SCOPE-BIND: ignore validity window"
+        },
+        {
+          "killed": true,
+          "killed_by": [
+            "SS-N08"
+          ],
+          "name": "R-SCOPE-COVERS: ignore subject scope"
+        },
+        {
+          "killed": true,
+          "killed_by": [
+            "SS-N09"
+          ],
+          "name": "R-SCOPE-COVERS: ignore intent template"
+        },
+        {
+          "killed": true,
+          "killed_by": [
+            "SS-N10"
+          ],
+          "name": "R-SCOPE-COVERS: ignore seq_alloc"
+        },
+        {
+          "killed": true,
+          "killed_by": [
+            "SS-N11"
+          ],
+          "name": "R-OFFLINE-REVOCATION: ignore revocation record"
+        },
+        {
+          "killed": true,
+          "killed_by": [
+            "SS-N12"
+          ],
+          "name": "R-OFFLINE-REVOCATION: ignore epoch public material availability"
+        },
+        {
+          "killed": true,
+          "killed_by": [
+            "SS-N13"
+          ],
+          "name": "R-SIGNING-CAPABILITY-ONLY: allow role or operator transfer"
+        },
+        {
+          "killed": true,
+          "killed_by": [
+            "SS-P06",
+            "SS-N16",
+            "SS-N17"
+          ],
+          "name": "R-SEALED-RECORD: apply live-lease step (2) to sealed records"
+        },
+        {
+          "killed": true,
+          "killed_by": [
+            "SS-N16",
+            "SS-N17"
+          ],
+          "name": "R-SEALED-RECORD: skip evidence axis for sealed records"
+        }
+      ],
+      "mutants_killed": 13,
+      "spec": "draft-li-rttp-iqa-addressing-04 sec. 5.1, 6.5, 8.1, 8.2.1, 8.2.2"
     }
   ],
   "mode": "author-produced (Mode A): the author's own checkers over the author's own vectors",
   "summary": {
-    "agree": 127,
-    "cases": 127,
-    "mutants": 93,
-    "mutants_killed": 93
+    "agree": 151,
+    "cases": 151,
+    "mutants": 106,
+    "mutants_killed": 106
   },
   "tool": "family_runner.py (Aicent-Stack/conformance family-runner)"
 }
