@@ -126,7 +126,7 @@ jobs:
           set -euo pipefail
           python3 -I family-runner/family_runner.py candidates "$RUNNER_TEMP/families.json"
           cmp "$RUNNER_TEMP/families.json" family-runner/run-output.json
-          python3 -c "import json; j=json.load(open('$RUNNER_TEMP/families.json')); s=j['summary']; assert s=={'cases':151,'agree':151,'mutants':106,'mutants_killed':106}, s; print('family runner ok:', s['cases'], 'cases agree,', s['mutants_killed'], 'mutants killed')"
+          python3 -c "import json; j=json.load(open('$RUNNER_TEMP/families.json')); s=j['summary']; assert s=={'cases':160,'agree':160,'mutants':107,'mutants_killed':107}, s; print('family runner ok:', s['cases'], 'cases agree,', s['mutants_killed'], 'mutants killed')"
 
       - name: Rerun the aae candidate pipeline; output must reproduce the recorded bytes
         run: |
