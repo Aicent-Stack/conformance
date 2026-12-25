@@ -1946,8 +1946,8 @@
       "spec": "draft-li-rttp-iqa-addressing-02 sec. 4.4, 4.2, 9.1"
     },
     {
-      "agree_count": 24,
-      "case_count": 24,
+      "agree_count": 33,
+      "case_count": 33,
       "cases": [
         {
           "agree": true,
@@ -2116,10 +2116,73 @@
           "got": "nonconformant:record_sig_bad",
           "id": "SS-N17",
           "rule": "R-SEALED-RECORD"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:context_missing_field",
+          "got": "nonconformant:context_missing_field",
+          "id": "SS-N19",
+          "rule": "R-OFFLINE-REVOCATION"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:context_missing_field",
+          "got": "nonconformant:context_missing_field",
+          "id": "SS-N20",
+          "rule": "R-OFFLINE-REVOCATION"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:context_missing_field",
+          "got": "nonconformant:context_missing_field",
+          "id": "SS-N21",
+          "rule": "R-SEALED-RECORD"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:context_missing_field",
+          "got": "nonconformant:context_missing_field",
+          "id": "SS-N22",
+          "rule": "R-SCOPE-BIND"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:root_epoch_mismatch",
+          "got": "nonconformant:root_epoch_mismatch",
+          "id": "SS-N23",
+          "rule": "R-SCOPE-BIND"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:context_null_field",
+          "got": "nonconformant:context_null_field",
+          "id": "SS-N24",
+          "rule": "R-CRED-ROOT-SIG"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:context_bad_type",
+          "got": "nonconformant:context_bad_type",
+          "id": "SS-N25",
+          "rule": "R-OFFLINE-REVOCATION"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:context_bad_mode",
+          "got": "nonconformant:context_bad_mode",
+          "id": "SS-N26",
+          "rule": "R-SEALED-RECORD"
+        },
+        {
+          "agree": true,
+          "expect": "nonconformant:context_missing_field",
+          "got": "nonconformant:context_missing_field",
+          "id": "SS-N27",
+          "rule": "R-SEALED-RECORD"
         }
       ],
       "family": "aicent-scoped-seal-key",
-      "mutant_count": 13,
+      "mutant_count": 14,
       "mutants": [
         {
           "killed": true,
@@ -2218,18 +2281,27 @@
             "SS-N17"
           ],
           "name": "R-SEALED-RECORD: skip evidence axis for sealed records"
+        },
+        {
+          "killed": true,
+          "killed_by": [
+            "SS-N19",
+            "SS-N20",
+            "SS-N21"
+          ],
+          "name": "R-OFFLINE-REVOCATION: supply omitted context fields by assumption"
         }
       ],
-      "mutants_killed": 13,
+      "mutants_killed": 14,
       "spec": "draft-li-rttp-iqa-addressing-04 sec. 5.1, 6.5, 8.1, 8.2.1, 8.2.2"
     }
   ],
   "mode": "author-produced (Mode A): the author's own checkers over the author's own vectors",
   "summary": {
-    "agree": 151,
-    "cases": 151,
-    "mutants": 106,
-    "mutants_killed": 106
+    "agree": 160,
+    "cases": 160,
+    "mutants": 107,
+    "mutants_killed": 107
   },
   "tool": "family_runner.py (Aicent-Stack/conformance family-runner)"
 }
