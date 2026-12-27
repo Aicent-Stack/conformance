@@ -63,3 +63,7 @@ This section is appended without altering any earlier text or evidence above. It
 | rpki | `scenario-rpki-credential-v3-20261224.tar.gz` | `8331a9f82167b65c1c9098fa37ffe961d9b66616779ceb5dc53b10186ce8a1ee` |
 | tanzuji | `scenario-tanzuji-credential-v3-20261224.tar.gz` | `ba1800c7e2df1cd6fc69597233819ee7855c53a6fc0750025cbbab3a4bfec8f7` |
 | tanzuji-org | `scenario-tanzuji-org-credential-v3-20261224.tar.gz` | `71fff5670a9acdc75bdc5a034eeb02cbba959fe6d4e04aaeaef77ff7a5070c0b` |
+
+## Pin record (2026-12-27) — revision 2 run at commit c0fe53c8
+
+The 2026-12-26 author-produced Mode A run of 33/33 cases agree and 14/14 mutants killed (seven-family 160/160 cases agree and 107/107 mutants killed) corresponds to this repository at commit `c0fe53c8208a0b1b06dad21810e4bbf0fa4e8942`, with the three files in `candidates/aicent-scoped-seal-key/` hashing to: `check.py` `4ac72e51daaea7514383b63334c693a4c286044293bcd434ec0c959aae1c2710`, `vectors.json` `4176eb51c32e38723e423b41a1c8002a22e6ffb99f34ec1d05ec47ca6473574f`, `mutate.py` `02836888aaf1595027712c90fb4ae20c409df62a32d2652cfd84a008b20041c0`. These pins are recorded as a historical anchor for the revision 2 run; no earlier entry is replaced.

@@ -1557,7 +1557,7 @@
     "sect-8.2.1",
     "sect-8.1"
    ],
-   "edit": "SS-N11 with declared context key revoked_serials omitted; absence is not checked-empty and MUST NOT be assumed",
+   "edit": "SS-N11 with declared context key revoked_serials omitted; absence is not a supplied value and MUST NOT be assumed",
    "input": {
     "root_pub": "80d93f1f86f0c5ce2d96cb6b8de758db749fcc3eaea5e6fab74b09a10507fd08",
     "root_epoch": "2026-12",
