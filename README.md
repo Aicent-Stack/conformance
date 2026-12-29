@@ -2,6 +2,15 @@
 
 This is the central registry of sealed, byte-replayable conformance run records for the **RTTP & IQA** dual-pillar line. Every run against an external conformance suite — independently produced or author-produced — is recorded here as a self-contained, offline-replayable directory and indexed below. Human-readable report pages live at [iqa.org/conformance/](https://iqa.org/conformance/).
 
+## Technical neutrality
+
+Attribution in this repository is technically neutral. Running a checker, reporting a
+defect, and maintaining artifacts are credited on the technical record by pinned digests
+and offline replay, regardless of who performed them. What is not credited is the campaign
+layer around a finding: coordinated mutual endorsement, attribution claims by association,
+private vocabulary or ledger pushes, and reciprocity demands for personal credit. Run
+records are judged on bytes alone.
+
 ## Directory layout — one top-level folder per lab or project
 
 | folder | lab / project | contents |
