@@ -98,6 +98,13 @@ Run reports ship with a citation block naming the runner, its repository, and it
 - [`agent-evidence-vectors`](https://github.com/probityai/agent-evidence-vectors) — the Probity AI audit-record contract; venue of the crosswalk and attestation-envelope threads (see [`probityai/`](probityai/))
 - Organization profile — [github.com/Aicent-Stack](https://github.com/Aicent-Stack)
 
+## External PR filings
+
+Drafts of PRs we intend to file in other repositories live under `external-prs/`,
+one subdirectory per upstream filing (`<owner>-<repo>-<issue>/`). These are staging
+archives of our own submissions, not upstream merges or third-party endorsements;
+the first entry is [`external-prs/aliyun-ai-agent-handbook-issue15/`](external-prs/aliyun-ai-agent-handbook-issue15/).
+
 ## License
 
 Apache-2.0. Vendored upstream inputs remain the work of their authors, credited per record in each directory's PROVENANCE.
