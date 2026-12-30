@@ -8,14 +8,16 @@ Nothing here is an upstream PR, an accepted change, or an endorsement by Aliyun.
 
 ## Contents
 
-- `pr_chapter_draft.md` — proposed new section `13.4.3 面向第三方独立验证的证据封存与离线复核`,
+All PR files live in [`issue15-pr-13.4.3/`](issue15-pr-13.4.3/), a dedicated folder for this single upstream filing.
+
+- [`issue15-pr-13.4.3/pr_chapter_draft.md`](issue15-pr-13.4.3/pr_chapter_draft.md) — proposed new section `13.4.3 面向第三方独立验证的证据封存与离线复核`,
   to be inserted after `13.4.2 审计事实与可复核证据链` in
   `04-governance/第 13 章　Agent 的可观测性.md`. Existing sections `13.4.3`–`13.4.5`
   would be renumbered by the editors if merged.
-- `pr_body_draft.md` — PR description, five-point mapping to the official comment,
+- [`issue15-pr-13.4.3/pr_body_draft.md`](issue15-pr-13.4.3/pr_body_draft.md) — PR description, five-point mapping to the official comment,
   reproducibility notes, version-alignment status and scope.
-- `official_issue15_comment.txt` — verbatim archive of the official response.
-- `ci/aliyun_pages.yml` — verbatim copy of the upstream repository's public GitHub Actions
+- [`issue15-pr-13.4.3/official_issue15_comment.txt`](issue15-pr-13.4.3/official_issue15_comment.txt) — verbatim archive of the official response.
+- [`issue15-pr-13.4.3/ci/aliyun_pages.yml`](issue15-pr-13.4.3/ci/aliyun_pages.yml) — verbatim copy of the upstream repository's public GitHub Actions
   workflow (`Build and publish reading site`), kept here so the draft can be checked against
   the same `npm run check` / `npm run build` / `npm run check:build` / `npm test` chain
   before filing upstream. It is an archived reference, not an active workflow of this repository.
