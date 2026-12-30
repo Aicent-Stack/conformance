@@ -28,3 +28,7 @@ The chapter describes a general engineering approach and uses `iqa-mcp 1.0.4` on
 open-source reference implementation. `rttp://` and `iqa://` are *IANA Provisional CRI 27/28*;
 `draft-li-rttp-iqa-addressing-04` is an *Independent Submission, in review* (Informational)
 document. No claim of standardization, adoption, certification or joint ownership is made.
+
+## Sibling PR filing
+
+- [PR #48 — reproducible engineering case](https://github.com/aliyun/ai-agent-handbook/pull/48): [`issue15-pr-48-engineering-case/`](issue15-pr-48-engineering-case/), independent of PR #47.

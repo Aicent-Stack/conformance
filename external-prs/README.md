@@ -24,7 +24,7 @@ The root of `external-prs/` holds no PR files; every filing lives in its own fol
 Existing paths in this repository are frozen — new filings are additive only.
 
 Current entry: [`aliyun-ai-agent-handbook-issue15/`](aliyun-ai-agent-handbook-issue15/)
-→ [`issue15-pr-13.4.3/`](aliyun-ai-agent-handbook-issue15/issue15-pr-13.4.3/).
+→ [`issue15-pr-13.4.3/`](aliyun-ai-agent-handbook-issue15/issue15-pr-13.4.3/) (PR #47, chapter draft) and [`issue15-pr-48-engineering-case/`](aliyun-ai-agent-handbook-issue15/issue15-pr-48-engineering-case/) (PR #48, reproducible engineering case).
 
 ## Technical neutrality
 
